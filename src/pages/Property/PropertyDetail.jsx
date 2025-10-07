@@ -1,6 +1,6 @@
 import { useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
-import { getPropertyById } from "../services/propertyService";
+import { getPropertyById } from "../../services/propertyService";
 
 function PropertyDetail() {
   const { id } = useParams();

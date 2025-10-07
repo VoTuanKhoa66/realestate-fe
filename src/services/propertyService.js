@@ -12,3 +12,18 @@ export const getPropertyById = async (id) => {
     return res.data;
 }
 
+export const createProperty = async (data) => {
+    const res = await axios.post(`${api}/properties`, data)
+    return res.data;
+}
+
+export const updateProperty = async (id, data) => {
+    const res = await axios.put(`${api}/properties/${id}`, data)
+    return res.data;
+}
+
+export const deleteProperty = async (id) => {
+    const res = await axios.delete(`${api}/properties/${id}`);
+    return res.data;
+}
+
